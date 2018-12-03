@@ -9,3 +9,10 @@
 ## Overview
 
 ### Basic Operation
+
+OpenNav uses 000webhost.com to host its servers, and all files can be found [here](navdataservice.000webhostapp.com), though the files are encrypted so you won't have much luck reading them. 
+
+There is a database that contains user information, so that data can be securely transferred to the device using RSA. Every device has have an app ID and a pair of RSA keys generated on first launch. The app ID and public key are uploaded to the database so the server can send encrypted information to the device.
+
+### Encryption
+
