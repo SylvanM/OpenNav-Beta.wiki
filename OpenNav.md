@@ -1,7 +1,7 @@
 # OpenNav Documentation
 
 ## Groups
-* [Classes and Structs](link)
+* [Classes and Structs](https://github.com/SylvanM/OpenNav/wiki/Classes-and-Structs)
 * [Helper Files](link)
 * [RSA](link)
 * [View Controllers](link)
